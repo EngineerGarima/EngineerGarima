@@ -1,17 +1,20 @@
 # Hi there, I'm Garima Prajapati 👋
 
-🎓 **M.Sc. Graduate (Gold Medalist) | Aspiring Cloud & Data Specialist**  
+🎓 **M.Sc. Graduate (Gold Medalist) | Aspiring Project Manager & Data Analyst**  
 📍 Ghaziabad, India | ⛩️ Learning Japanese & Cloud Technologies
 
 ---
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/garima-prajapati-b17540266) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/garima-prajapati-data-analyst)
 
 ---
 
 ### 💫 About Me
-Lifelong learner transitioning from Life Sciences to Tech. Passionate about computing, data, and problem-solving, with a long-term goal in **Cloud Engineering** while exploring Data Analytics, AI/ML, and Web Development.
+Analytical thinker bridging science, data, and structured project delivery. Passionate about solving complex workflow bottlenecks, building data-driven decision frameworks, and coordinating technical milestones.
+
+- 📊 **What I Do:** Analyze data using SQL & Python, build clean dashboards, and track project tasks.
+- 🎯 **What I'm Learning:** Project management fundamentals, agile workflows, and data visualization.
 
 ---
 
@@ -23,7 +26,6 @@ Lifelong learner transitioning from Life Sciences to Tech. Passionate about comp
 | **Analytics & Productivity** | MS Excel, MS Word, MS PowerPoint | Intermediate |
 | **Visualization** | Power BI, Google Sheets | Practitioner |
 | **Languages** | C++, Java | Beginner |
-| **ML Lifecycle** | EDA, Feature Engineering, Model Training & Deployment | Applied |
 
 ---
 
