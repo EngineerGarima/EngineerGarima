@@ -1,7 +1,7 @@
 # Hi there, I'm Garima Prajapati 👋
 
 🎓 **M.Sc. Graduate (Gold Medalist) | Aspiring Project Manager & Data Analyst**  
-📍 Ghaziabad, India | ⛩️ Learning Japanese & Cloud Technologies
+📍 Ghaziabad, India 
 
 ---
 
